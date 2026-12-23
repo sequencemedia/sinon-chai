@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/sinon-chai",
-  "version": "0.0.266",
+  "version": "0.0.267",
   "description": "Extends Chai with assertions for Sinon",
   "keywords": [
     "chai",
